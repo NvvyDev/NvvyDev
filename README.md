@@ -21,7 +21,7 @@ I build software that is easy to read, well tested and ready for the next change
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,spring,java,ts,react,rust,go&theme=dark" alt="Kotlin, Spring, Java, TypeScript, React, Rust, Go" /><br />
+  <img src="https://skillicons.dev/icons?i=kotlin,spring,java,ts,react,solidjs,rust,go&theme=dark" alt="Kotlin, Spring, Java, TypeScript, React, SolidJS, Rust, Go" /><br />
   <img src="https://skillicons.dev/icons?i=aws,postgres,kafka,terraform,docker,kubernetes,gitlab,idea&theme=dark" alt="AWS, PostgreSQL, Kafka, Terraform, Docker, Kubernetes, GitLab, IntelliJ IDEA" />
 </p>
 
@@ -43,8 +43,8 @@ Gradle and Shell Script run configurations a team shares as IntelliJ `.run/*.run
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=NvvyDev&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=NvvyDev&show_icons=true&count_private=true&include_all_commits=true&theme=default&hide_border=true" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=NvvyDev&show_icons=true&theme=github_dark&hide_border=true" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=NvvyDev&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NvvyDev&layout=compact&theme=github_dark&hide_border=true" />
