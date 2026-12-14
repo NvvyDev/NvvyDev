@@ -10,20 +10,29 @@
 
 ## About me
 
-I build software that is easy to read, well tested and ready for the next change. Based in Linz, Austria.
+CTO, solution architect and software engineer from Linz, Austria. I turn legacy systems into secure, automated
+platforms and build teams that own quality.
 
-- Clean code, hexagonal architecture and test-driven development are how I work every day.
-- Each day I try to get 1% better.
-- Currently building microservices with Kotlin and Spring Boot, frontends with React and TypeScript, and platform
-  infrastructure on AWS with OpenTofu, Kafka and Keycloak.
-- Happy to talk about architecture, testing and developer experience.
+- **Agentic engineering:** AI agents write, test and refactor much of our code. The engineers own the decisions:
+  architecture, trade-offs and what the change costs later. Every agent result passes an independent review and a
+  quality gate before it ships.
+- **Craft:** clean code, hexagonal architecture and test-driven development, so the next change stays cheap.
+- **People:** AI does not replace juniors. They learn architecture by making the small decisions first, and we keep
+  investing in them.
+- **Now:** Kotlin and Spring Boot microservices, React, SolidJS and TypeScript frontends, AWS with OpenTofu, Kafka and
+  Keycloak.
+- Happy to talk about agentic engineering, architecture and testing.
 
 ## Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=kotlin,spring,java,ts,react,solidjs,rust,go,py&theme=dark" alt="Kotlin, Spring, Java, TypeScript, React, SolidJS, Rust, Go, Python" /><br />
-  <img src="https://skillicons.dev/icons?i=aws,postgres,kafka,terraform,docker,kubernetes,gitlab,idea&theme=dark" alt="AWS, PostgreSQL, Kafka, Terraform, Docker, Kubernetes, GitLab, IntelliJ IDEA" />
+  <img src="https://skillicons.dev/icons?i=aws,postgres,kafka,terraform,docker,kubernetes,gitlab&theme=dark" alt="AWS, PostgreSQL, Kafka, Terraform, Docker, Kubernetes, GitLab" /><br />
+  <img src="assets/stack-extra.svg" height="48" alt="Claude, OpenIDEA, PostHog, Datadog, Stripe" />
 </p>
+
+<sub>Brand icons from <a href="https://simpleicons.org">Simple Icons</a> (CC0); OpenIDEA logo from
+<a href="https://github.com/l0ng-ai/openidea">l0ng-ai/openidea</a> (Apache-2.0).</sub>
 
 ## Featured project
 
