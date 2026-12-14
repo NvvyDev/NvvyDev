@@ -28,7 +28,7 @@ platforms and build teams that own quality.
 <p align="center">
   <img src="https://skillicons.dev/icons?i=kotlin,spring,java,ts,react,solidjs,rust,go,py&theme=dark" alt="Kotlin, Spring, Java, TypeScript, React, SolidJS, Rust, Go, Python" /><br />
   <img src="https://skillicons.dev/icons?i=aws,postgres,kafka,terraform,docker,kubernetes,gitlab&theme=dark" alt="AWS, PostgreSQL, Kafka, Terraform, Docker, Kubernetes, GitLab" /><br />
-  <img src="assets/stack-extra.svg" height="48" alt="Claude, OpenIDEA, PostHog, Datadog, Stripe" />
+  <img src="assets/stack-extra.svg" height="48" alt="Claude, OpenIDEA, PostHog, Datadog, Stripe, Keycloak" />
 </p>
 
 <sub>Brand icons from <a href="https://simpleicons.org">Simple Icons</a> (CC0); OpenIDEA logo from
