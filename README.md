@@ -21,7 +21,7 @@ I build software that is easy to read, well tested and ready for the next change
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,spring,java,ts,react,solidjs,rust,go&theme=dark" alt="Kotlin, Spring, Java, TypeScript, React, SolidJS, Rust, Go" /><br />
+  <img src="https://skillicons.dev/icons?i=kotlin,spring,java,ts,react,solidjs,rust,go,py&theme=dark" alt="Kotlin, Spring, Java, TypeScript, React, SolidJS, Rust, Go, Python" /><br />
   <img src="https://skillicons.dev/icons?i=aws,postgres,kafka,terraform,docker,kubernetes,gitlab,idea&theme=dark" alt="AWS, PostgreSQL, Kafka, Terraform, Docker, Kubernetes, GitLab, IntelliJ IDEA" />
 </p>
 
